@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/home/benito/pytorch-study/.venv/bin/python",
+  "jupyter.kernels.excludePythonEnvironments": []
+}
